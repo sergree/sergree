@@ -7,8 +7,8 @@
 ## Достижения
 
 - **2026**: Рейтинг Python-разработчиков [stardev.io](https://stardev.io/) по числу звёзд на GitHub
-  - [**1-е место** в Москве][Stardev Python Moscow] среди 17 000+ разработчиков [📸](stardev_top1_python_moscow_2026.png)
-  - [**5-е место** в России][Stardev Python Russia] среди 50 000+ разработчиков [📸](stardev_top5_python_russia_2026.png)
+  - [**1-е место** в Москве][Stardev Python Moscow] среди&nbsp;17&nbsp;000+ разработчиков [📸](stardev_top1_python_moscow_2026.png)
+  - [**5-е место** в России][Stardev Python Russia] среди&nbsp;50&nbsp;000+ разработчиков [📸](stardev_top5_python_russia_2026.png)
 - **2023**: [Топ-20 авторов Хабра][Habr] [📸](habr_top20_2023.jpg)
 
 ## Текущая деятельность
